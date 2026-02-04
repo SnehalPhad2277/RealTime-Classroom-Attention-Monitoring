@@ -1,0 +1,93 @@
+.dashboard {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.status {
+  font-weight: bold;
+}
+
+.status.connected {
+  color: green;
+}
+
+.status.disconnected {
+  color: red;
+}
+
+.controls {
+  margin: 15px 0;
+}
+
+.controls button {
+  margin-left: 10px;
+  padding: 6px 12px;
+}
+
+.message {
+  color: blue;
+  margin-bottom: 10px;
+}
+
+.video-section {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.video-feed {
+  width: 80%;
+  max-width: 900px;
+  border-radius: 10px;
+  border: 3px solid #333;
+}
+
+.students-section {
+  margin-top: 30px;
+}
+
+.students-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.student-card {
+  width: 260px;
+  padding: 15px;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.student-card.Attentive {
+  border-left: 8px solid green;
+}
+
+.student-card.Partially\ Attentive {
+  border-left: 8px solid orange;
+}
+
+.student-card.Not\ Attentive {
+  border-left: 8px solid red;
+}
+.report-section {
+  margin-top: 30px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #333;
+  color: white;
+}

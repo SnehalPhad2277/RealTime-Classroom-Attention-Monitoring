@@ -1,0 +1,121 @@
+/* Background styling */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #6a0dad, #b19cd9);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Login card */
+.login-box {
+  background-color: #ffffff;
+  padding: 40px 50px;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  text-align: center;
+  animation: fadeIn 1s ease;
+}
+
+/* Heading */
+.login-box h2 {
+  color: #6a0dad;
+  margin-bottom: 10px;
+}
+
+/* Subtitle */
+.subtitle {
+  color: #666;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+/* Input styling */
+.input-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: 0.3s ease;
+  font-size: 14px;
+}
+
+.input-group input:focus {
+  border-color: #6a0dad;
+  box-shadow: 0 0 8px rgba(106, 13, 173, 0.3);
+  outline: none;
+}
+
+/* Button styling */
+.login-btn {
+  background: #6a0dad;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  width: 100%;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #520a9a;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(106, 13, 173, 0.3);
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.error-msg {
+  color: red;
+  font-size: 14px;
+  background-color: #ffe6e6;
+  border-radius: 6px;
+  padding: 6px;
+  margin-bottom: 10px;
+  animation: shake 0.2s ease-in-out 2;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-3px); }
+  75% { transform: translateX(3px); }
+}
+.success-msg {
+  color: green;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+.register-link {
+  text-align: center;
+  margin-top: 15px;
+}
+.register-link a {
+  color: #5b21b6;
+  font-weight: 600;
+}

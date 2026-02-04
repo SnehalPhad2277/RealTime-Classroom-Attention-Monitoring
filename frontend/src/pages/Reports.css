@@ -1,0 +1,27 @@
+.reports {
+  text-align: center;
+  margin-top: 60px;
+  color: #333;
+}
+
+table {
+  margin: 30px auto;
+  border-collapse: collapse;
+  width: 80%;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+th {
+  background-color: #6a0dad;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f5ff;
+}
